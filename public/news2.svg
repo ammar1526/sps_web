@@ -1,0 +1,15 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#fff"/>
+  <rect x="120" y="120" width="960" height="560" fill="#000" opacity="0.08"/>
+  <path d="M300 240h520c32 0 58 26 58 58v228c0 32-26 58-58 58H300c-32 0-58-26-58-58V298c0-32 26-58 58-58Z" fill="#fff" stroke="#000" stroke-width="16"/>
+  <path d="M490 300h260c10 0 18 8 18 18v136c0 10-8 18-18 18H490c-10 0-18-8-18-18V318c0-10 8-18 18-18Z" fill="#000" opacity="0.08"/>
+  <path d="M380 500l-90 90m0-90 90 90" stroke="#000" stroke-width="20" stroke-linecap="round"/>
+  <rect x="340" y="280" width="400" height="32" fill="#000"/>
+  <rect x="340" y="340" width="300" height="24" fill="#000" opacity="0.7"/>
+  <rect x="340" y="380" width="440" height="24" fill="#000" opacity="0.5"/>
+  <rect x="340" y="420" width="280" height="24" fill="#000" opacity="0.5"/>
+  <rect x="340" y="460" width="180" height="24" fill="#000" opacity="0.7"/>
+  <path d="M820 180l180 70v120l-180 70V180Z" fill="#000" opacity="0.08"/>
+  <path d="M820 180l180 70v120l-180 70V180Z" fill="none" stroke="#000" stroke-width="16"/>
+  <path d="M860 240h100M860 290h60" stroke="#000" stroke-width="16" stroke-linecap="round"/>
+</svg>
